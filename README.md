@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Davi%20Henzo&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Desenvolvedor%20Web%20Front-end%20%26%20Back-end&descAlignY=58&descSize=20" alt="Davi Henzo" width="100%" />
-
 <a href="https://github.com/Davivilas1">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+o+Davi+(Vilas)+Henzo+%F0%9F%91%8B;T%C3%A9cnico+em+Inform%C3%A1tica+para+Internet+(ITB+%E2%80%93+FIEB);Construo+aplica%C3%A7%C3%B5es+web+completas+e+responsivas;Buscando+est%C3%A1gio+em+TI+%2F+Desenvolvimento+Web" alt="Typing SVG" />
 </a>
@@ -127,6 +125,5 @@ Se você gostou do meu trabalho ou tem uma oportunidade, ficarei feliz em falar 
   <img src="https://img.shields.io/badge/Enviar_e--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" alt="" width="100%" />
 
 </div>
