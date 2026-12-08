@@ -6,7 +6,7 @@
 
 ITB — FIEB · São Paulo, Brasil
 
-[![Portfólio](https://img.shields.io/badge/PORTF%C3%93LIO-087F8C?style=for-the-badge&logo=vercel&logoColor=white)](https://davihenzo.vercel.app)
+[![Portfólio](./assets/portfolio-button.svg)](https://davihenzo.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davi-henzo-sousa)
 [![E-mail](https://img.shields.io/badge/E--MAIL-34454D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:davihenzo001@gmail.com)
 
