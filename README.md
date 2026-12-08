@@ -1,78 +1,44 @@
 <div align="center">
 
-<a href="https://github.com/Davivilas1">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+o+Davi+(Vilas)+Henzo+%F0%9F%91%8B;T%C3%A9cnico+em+Inform%C3%A1tica+para+Internet+(ITB+%E2%80%93+FIEB);Construo+aplica%C3%A7%C3%B5es+web+completas+e+responsivas;Buscando+est%C3%A1gio+em+TI+%2F+Desenvolvimento+Web" alt="Typing SVG" />
-</a>
+# Davi Henzo
 
-<br/>
+**Desenvolvedor Web Full Stack · Técnico em Informática para Internet**
 
-<img src="https://img.shields.io/badge/📍_Barueri,_SP-0d1117?style=flat-square" alt="Localização" />
-<img src="https://img.shields.io/badge/🎓_ITB_–_FIEB-0d1117?style=flat-square" alt="Formação" />
-<img src="https://img.shields.io/badge/💼_Aberto_a_oportunidades-238636?style=flat-square" alt="Aberto a oportunidades" />
+ITB — FIEB · São Paulo, Brasil
 
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/davi-henzo-sousa" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:davihenzo001@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://davihenzo.vercel.app" target="_blank">
-  <img src="https://img.shields.io/badge/Portf%C3%B3lio-087F8C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio profissional" />
-</a>
+[![Portfólio](https://img.shields.io/badge/PORTF%C3%93LIO-087F8C?style=for-the-badge&logo=vercel&logoColor=white)](https://davihenzo.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davi-henzo-sousa)
+[![E-mail](https://img.shields.io/badge/E--MAIL-34454D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:davihenzo001@gmail.com)
 
 </div>
 
-<br/>
+## Sobre mim
 
-## 👨‍💻 Sobre mim
+Técnico em Informática para Internet pelo ITB – FIEB. Desenvolvo aplicações web completas, da prototipação à publicação, com interesse em arquitetura de sistemas, comunicação em tempo real e experiência do usuário.
 
-Sou recém-formado em **Técnico em Informática para Internet (ITB – FIEB)** e gosto de transformar ideias em aplicações web completas: do protótipo no Figma até o deploy.
+Atualmente construo projetos autorais de forma independente e busco oportunidades de estágio ou posições iniciais em tecnologia.
 
-Estou em busca de uma oportunidade como **Estagiário em TI / Desenvolvimento Web** ou **Jovem Aprendiz**, onde eu possa contribuir com código limpo, interfaces bem cuidadas e vontade de aprender todo dia.
-
-- 🔭 Trabalhando em evoluir minhas habilidades de **Front-end e Back-end**
-- 🤝 Acostumado a trabalhar em equipe, com **branches e Pull Requests**
-- 📬 Quer conversar? É só me chamar no LinkedIn ou por e-mail
-
----
-
-## 🚀 Projeto em Destaque: KeeperHub (TCC)
-
-> **Plataforma web modular (PWA)** para organizar a rotina pessoal e doméstica em um só lugar.
-
-| | |
-|---|---|
-| 🧩 **Módulos** | Finanças, Despensa, Pets e Medicamentos |
-| ✨ **Recursos** | Seleção dinâmica de planos, assistente integrado e tema claro/escuro |
-| 👥 **Colaboração** | Desenvolvido em equipe, com **700+ commits** e fluxo via branches e Pull Requests |
-| 🛠️ **Minha atuação** | Interfaces responsivas, prototipação no Figma, modelagem e integração com MySQL, arquitetura modular Front-end/Back-end |
+## Atividade de desenvolvimento
 
 <div align="center">
 
-<a href="https://keeperhub-iota.vercel.app" target="_blank">
-  <img src="https://img.shields.io/badge/🌐_Acessar_aplicação-238636?style=for-the-badge" alt="Acessar aplicação" />
-</a>
-<a href="https://github.com/pjlkaw/keeperhub" target="_blank">
-  <img src="https://img.shields.io/badge/📂_Ver_repositório-1f6feb?style=for-the-badge" alt="Ver repositório" />
-</a>
+<img src="./assets/atividade.svg" alt="386 ou mais commits identificados, três projetos em destaque e dois projetos autorais" width="860" />
 
 </div>
 
-<!--
-DICA: adicione um print ou GIF do KeeperHub funcionando aqui.
-1. Suba a imagem em uma pasta do repositório Davivilas1 (ex: /assets/keeperhub.png)
-2. Descomente a linha abaixo:
+> Dados consultados em 07/12/2026: 386 commits distintos associados ao meu usuário nas branches verificadas dos repositórios acessíveis. Inclui o trabalho no KeeperHub em equipe. Não é o total histórico da conta.
 
-<div align="center">
-  <img src="assets/keeperhub.png" alt="KeeperHub" width="80%" />
-</div>
--->
+[Histórico de contribuições](https://github.com/Davivilas1#js-contribution-activity) · [Repositórios](https://github.com/Davivilas1?tab=repositories) · [Seguidores](https://github.com/Davivilas1?tab=followers)
 
----
+## Projetos selecionados
 
-## 🛠️ Stack & Ferramentas
+| Projeto | Minha atuação | Acesso |
+|---|---|---|
+| **Elozy** | Idealizador e desenvolvedor individual. Comunicação em tempo real, servidores, voz e compartilhamento de tela. | [Aplicação](https://elozy-app.onrender.com) |
+| **KeeperHub** | TCC em equipe. Responsável pelo módulo de Finanças, APIs, MySQL e interfaces responsivas. | [Aplicação](https://keeperhub-iota.vercel.app) · [Código](https://github.com/pjlkaw/keeperhub) |
+| **VilasFlow** | Idealizador e desenvolvedor individual. Plataforma de agendamentos em desenvolvimento. | [Portfólio](https://davihenzo.vercel.app) |
+
+## Tecnologias
 
 <div align="center">
 
@@ -80,43 +46,13 @@ DICA: adicione um print ou GIF do KeeperHub funcionando aqui.
 
 </div>
 
-| Área | Tecnologias |
-|---|---|
-| **Front-end** | HTML5 · CSS3 · JavaScript · React |
-| **Back-end & APIs** | Node.js · Express · APIs REST |
-| **Banco de dados** | MySQL · PostgreSQL |
-| **Tempo real** | Socket.IO · WebRTC |
-| **UI/UX** | Figma · Interfaces responsivas |
-| **Versionamento & Deploy** | Git · GitHub · Vercel · Render · Neon |
+| Front-end | Back-end e dados | Ferramentas e infraestrutura |
+|---|---|---|
+| HTML5 · CSS3 · JavaScript · React | Node.js · Express · MySQL · PostgreSQL | Git · GitHub · Figma · Vercel · Render · Neon |
+| Interfaces responsivas | REST · Socket.IO · WebRTC | Prototipação e deploy |
 
----
+## Vamos conversar?
 
-## 📂 Portfólio profissional
+Conheça meus projetos, minha trajetória e minhas competências no **[portfólio profissional](https://davihenzo.vercel.app)**.
 
-Conheça minha trajetória, meus projetos autorais e minhas contribuições em equipe, com demonstrações e detalhes técnicos.
-
-**[Acessar meu portfólio ↗](https://davihenzo.vercel.app)**
-
-## 📊 Atividade no GitHub
-
-- [Histórico de contribuições](https://github.com/Davivilas1#js-contribution-activity)
-- [Repositórios públicos](https://github.com/Davivilas1?tab=repositories)
-- [Seguidores](https://github.com/Davivilas1?tab=followers) · [Estrelas](https://github.com/Davivilas1?tab=stars)
-
----
-
-<div align="center">
-
-### 💬 Vamos conversar?
-
-Estou aberto a oportunidades de estágio, jovem aprendiz e posições iniciais em desenvolvimento web. Vamos conversar?
-
-<a href="https://www.linkedin.com/in/davi-henzo-sousa" target="_blank">
-  <img src="https://img.shields.io/badge/Falar_no_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:davihenzo001@gmail.com">
-  <img src="https://img.shields.io/badge/Enviar_e--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/davi-henzo-sousa) · [E-mail](mailto:davihenzo001@gmail.com)
