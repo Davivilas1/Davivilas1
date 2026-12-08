@@ -18,8 +18,8 @@
 <a href="mailto:davihenzo001@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
-<a href="https://keeperhub-iota.vercel.app" target="_blank">
-  <img src="https://img.shields.io/badge/KeeperHub-Online-6e40c9?style=for-the-badge&logo=vercel&logoColor=white" alt="KeeperHub" />
+<a href="https://davihenzo.vercel.app" target="_blank">
+  <img src="https://img.shields.io/badge/Portf%C3%B3lio-087F8C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio profissional" />
 </a>
 
 </div>
@@ -76,39 +76,32 @@ DICA: adicione um print ou GIF do KeeperHub funcionando aqui.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,mysql,figma,git,github,vercel&perline=8" alt="Stack" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mysql,postgres,figma,git,github,vercel&amp;perline=6" alt="HTML, CSS, JavaScript, React, Node.js, Express, MySQL, PostgreSQL, Figma, Git, GitHub e Vercel" />
 
 </div>
 
 | Área | Tecnologias |
 |---|---|
-| **Front-end** | HTML5 · CSS3 · JavaScript |
-| **Back-end & Dados** | MySQL |
-| **Design** | Figma |
-| **Versionamento & Deploy** | Git · GitHub · Vercel |
+| **Front-end** | HTML5 · CSS3 · JavaScript · React |
+| **Back-end & APIs** | Node.js · Express · APIs REST |
+| **Banco de dados** | MySQL · PostgreSQL |
+| **Tempo real** | Socket.IO · WebRTC |
+| **UI/UX** | Figma · Interfaces responsivas |
+| **Versionamento & Deploy** | Git · GitHub · Vercel · Render · Neon |
 
 ---
 
-## 📊 GitHub
+## 📂 Portfólio profissional
 
-<div align="center">
+Conheça minha trajetória, meus projetos autorais e minhas contribuições em equipe, com demonstrações e detalhes técnicos.
 
-<img src="https://img.shields.io/github/followers/Davivilas1?label=Seguidores&style=for-the-badge&logo=github&color=1f6feb&labelColor=0d1117" alt="Seguidores" />
-<img src="https://img.shields.io/github/stars/Davivilas1?label=Estrelas&style=for-the-badge&logo=github&color=e3b341&labelColor=0d1117" alt="Estrelas" />
-<img src="https://komarev.com/ghpvc/?username=Davivilas1&label=Visitas&style=for-the-badge&color=6e40c9&labelColor=0d1117" alt="Visitas" />
+**[Acessar meu portfólio ↗](https://davihenzo.vercel.app)**
 
-</div>
+## 📊 Atividade no GitHub
 
-<!--
-OPCIONAL: cards de estatísticas. O serviço público do github-readme-stats
-costuma ficar fora do ar, por isso deixei comentado. Se quiser testar,
-remova as marcas de comentário:
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Davivilas1&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Davivilas1&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" height="165" />
-</div>
--->
+- [Histórico de contribuições](https://github.com/Davivilas1#js-contribution-activity)
+- [Repositórios públicos](https://github.com/Davivilas1?tab=repositories)
+- [Seguidores](https://github.com/Davivilas1?tab=followers) · [Estrelas](https://github.com/Davivilas1?tab=stars)
 
 ---
 
@@ -116,7 +109,7 @@ remova as marcas de comentário:
 
 ### 💬 Vamos conversar?
 
-Se você gostou do meu trabalho ou tem uma oportunidade, ficarei feliz em falar com você.
+Estou aberto a oportunidades de estágio, jovem aprendiz e posições iniciais em desenvolvimento web. Vamos conversar?
 
 <a href="https://www.linkedin.com/in/davi-henzo-sousa" target="_blank">
   <img src="https://img.shields.io/badge/Falar_no_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
