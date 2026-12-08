@@ -34,8 +34,8 @@ Atualmente construo projetos autorais de forma independente e busco oportunidade
 
 | Projeto | Minha atuação | Acesso |
 |---|---|---|
-| **Elozy** | Idealizador e desenvolvedor individual. Comunicação em tempo real, servidores, voz e compartilhamento de tela. | [Aplicação](https://elozy-app.onrender.com) |
-| **KeeperHub** | TCC em equipe. Responsável pelo módulo de Finanças, APIs, MySQL e interfaces responsivas. | [Aplicação](https://keeperhub-iota.vercel.app) · [Código](https://github.com/pjlkaw/keeperhub) |
+| **Elozy** | Idealizador e desenvolvedor individual. Comunicação em tempo real, servidores, voz e compartilhamento de tela. | [Apresentação no portfólio](https://davihenzo.vercel.app/#projetos) |
+| **KeeperHub** | TCC em equipe. Responsável pelo módulo de Finanças, APIs, MySQL e interfaces responsivas. | [Apresentação no portfólio](https://davihenzo.vercel.app/#projetos) · [Código](https://github.com/pjlkaw/keeperhub) |
 | **VilasFlow** | Idealizador e desenvolvedor individual. Plataforma de agendamentos em desenvolvimento. | [Portfólio](https://davihenzo.vercel.app) |
 
 ## Tecnologias
